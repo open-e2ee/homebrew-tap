@@ -6,23 +6,23 @@ class Oe < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/open-e2ee/oe/releases/download/v6.4.0/oe_6.4.0_darwin_arm64.tar.gz"
-      sha256 "a85afd773ce65f6f4d4331237ac64de212d27c26e90d022ccbfc8c93715e417e"
+      url "https://github.com/open-e2ee/oe/releases/download/v6.5.0/oe_6.5.0_darwin_arm64.tar.gz"
+      sha256 "f830e00bb2571a4f6fdc2a66fa46d9f5d483a5175483e6c8823a849d99cb83bc"
     end
     on_intel do
-      url "https://github.com/open-e2ee/oe/releases/download/v6.4.0/oe_6.4.0_darwin_amd64.tar.gz"
-      sha256 "27734f17d50b10d4b2372324cada7ccf82773fc6065e6d173dde95750cbfe2b8"
+      url "https://github.com/open-e2ee/oe/releases/download/v6.5.0/oe_6.5.0_darwin_amd64.tar.gz"
+      sha256 "de605ccdaf8b6d1cae1dd456ee464470eea4109236fd6ea55668e3631cbe5d92"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/open-e2ee/oe/releases/download/v6.4.0/oe_6.4.0_linux_arm64.tar.gz"
-      sha256 "99ad3be77a65b1527e0c083dc766c052898447efdf06047fadfc02087ba327c3"
+      url "https://github.com/open-e2ee/oe/releases/download/v6.5.0/oe_6.5.0_linux_arm64.tar.gz"
+      sha256 "1c134b881edcb7f7d9d8928faa715a06eee8bb8248c21987538d6e699b1bd118"
     end
     on_intel do
-      url "https://github.com/open-e2ee/oe/releases/download/v6.4.0/oe_6.4.0_linux_amd64.tar.gz"
-      sha256 "e7c2839f5eb66934f9183d5422eaf190fcaea1225d5063dfb49af277fa5036b3"
+      url "https://github.com/open-e2ee/oe/releases/download/v6.5.0/oe_6.5.0_linux_amd64.tar.gz"
+      sha256 "5472e77a5ee18ef37153742b0f8cb14ee1f0da7fef33fc8cde058fe395684144"
     end
   end
 
